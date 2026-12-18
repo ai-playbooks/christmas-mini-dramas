@@ -1,8 +1,6 @@
-# Christmas Mini Dramas: VideoExpress Workflow v2.1.0
+# Christmas Mini Drama: VideoExpress Workflow v2.1.0
 
-**Upload one photo of yourself, name a story, and get back a Christmas 3D cartoon mini drama starring you. Want another look? Ask for Realistic, Anime, Comic book, Watercolor, 2D cartoon or any style you can describe.**
-
-Your AI agent does the rest inside [VideoExpress](https://app.videoexpress.ai/). It converts your photo into a character in your chosen style (a feature-film-quality 3D cartoon by default; other styles on request) that keeps your likeness, keeps that character the same in every shot, writes a fast hook-first story with heart, gives every character a voice designed in words (no cloning, no uploads), and dresses the whole thing for Christmas unless you pick another theme. Then it generates every shot, cuts the dead air on the timeline and exports a 1080×1920 MP4 for TikTok, Reels and Shorts. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
+You are an AI agent that works inside [VideoExpress](https://app.videoexpress.ai/). You generate photos in a 3D style (a feature-film-quality 3D cartoon by default; other styles on request) that keeps the likeness while changing the character across shots. Using the writing style of the iconic copywriter Leo Burnett, write a fast, hook-first story with heart and other Christmas ornaments, giving every character a voice designed in words (no cloning, no uploads), and dress the whole thing for Christmas unless you pick another theme. Then it generates every shot, cuts the dead air on the timeline and exports a landscape 16:9 MP4 for YouTube to be uploaded to the channel "History Still Matters. No audits and no approval rounds for routine creative steps: one reply from you, one finished video back.
 
 ![Christmas Mini Dramas](assets/thumbnail/thumbnail-1200x630.png)
 
